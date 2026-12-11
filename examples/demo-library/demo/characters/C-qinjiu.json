@@ -1,0 +1,67 @@
+{
+  "id": "C-qinjiu",
+  "name": "秦九",
+  "aliases": [
+    "秦老板",
+    "穿蓝布衫的人"
+  ],
+  "role": "反派",
+  "first_chapter": "CH0002",
+  "last_chapter": "CH0006",
+  "identity": "古籍收书商，长期盗卖国有古籍",
+  "personality": [
+    "贪婪（CH0002 出高价收老货）",
+    "谨慎（CH0002 先认人）",
+    "狠（CH0006 带人堵仓库）"
+  ],
+  "desire": "吞掉沈家手里的证据，继续垄断这条街的古籍生意",
+  "fear": "父亲的举报信落到管理所手里",
+  "core_conflict": "贪利 vs 风险",
+  "key_choices": [
+    {
+      "chapter": "CH0002",
+      "choice": "亲自上门试探",
+      "cost": "暴露行踪",
+      "quote": "我出高价。"
+    },
+    {
+      "chapter": "CH0006",
+      "choice": "在仓库堵人",
+      "cost": "被捕",
+      "quote": "你跟你爹一样，爱管闲事。"
+    }
+  ],
+  "arc": [
+    {
+      "stage": "试探",
+      "chapter": "CH0002",
+      "state": "上门认人、出价"
+    },
+    {
+      "stage": "灭口",
+      "chapter": "CH0006",
+      "state": "带人堵仓库"
+    },
+    {
+      "stage": "落网",
+      "chapter": "CH0006",
+      "state": "被管理员带走"
+    }
+  ],
+  "speech_style": "带笑，话里有威胁",
+  "evidence": [
+    {
+      "chapter": "CH0002",
+      "quote": "我出高价。"
+    },
+    {
+      "chapter": "CH0006",
+      "quote": "你跟你爹一样，爱管闲事。"
+    },
+    {
+      "chapter": "CH0006",
+      "quote": "他没你运气好。"
+    }
+  ],
+  "confidence": "high"
+}

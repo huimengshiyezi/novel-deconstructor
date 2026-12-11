@@ -1,0 +1,17 @@
+{
+  "chapters": 6,
+  "total_chars": 3204,
+  "sentence_avg": 13.0,
+  "sentence_median": 12,
+  "sentence_p90": 23,
+  "long_sentence_ratio": 0.005,
+  "short_sentence_ratio": 0.423,
+  "dialogue_ratio": 0.452,
+  "paragraph_avg_chars": 27.2,
+  "chapter_chars": {
+    "min": 461,
+    "max": 674,
+    "avg": 534.0
+  },
+  "hook_distribution": {}
+}

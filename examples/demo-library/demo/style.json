@@ -1,0 +1,108 @@
+{
+  "pov": "第三人称限知，主要贴沈砚，少量切换老周动作",
+  "stats": {
+    "sentence_avg": 13.0,
+    "sentence_median": 12,
+    "sentence_p90": 23,
+    "short_sentence_ratio": 0.423,
+    "long_sentence_ratio": 0.005,
+    "dialogue_ratio": 0.452,
+    "paragraph_avg_chars": 27.2,
+    "chapter_chars_avg": 534.0
+  },
+  "hook_distribution": {
+    "悬念": 3,
+    "反转": 1,
+    "情绪": 2
+  },
+  "openings": [
+    {
+      "chapter": "CH0001",
+      "type": "异常物件开场",
+      "quote": "半枚铜钥匙，断口很旧。",
+      "verdict": "有效：第 5 段给异常物件，第 1 章末给外部威胁，两个问题同时挂起"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "短句推进",
+      "desc": "关键情绪不解释，用短句+动作落地",
+      "examples": [
+        {
+          "chapter": "CH0004",
+          "quote": "老周的手抖了一下。茶水洒在柜面上。"
+        }
+      ],
+      "imitable_action": "情绪节点每句 ≤15 字，一段不超过 3 句，动作代替心理"
+    },
+    {
+      "name": "物件做钩子",
+      "desc": "同一物件反复出现，每次多给一层信息",
+      "examples": [
+        {
+          "chapter": "CH0001",
+          "quote": "半枚铜钥匙，断口很旧。"
+        },
+        {
+          "chapter": "CH0005",
+          "quote": "铁盒在父亲旧屋的床底下。"
+        }
+      ],
+      "imitable_action": "每 2–3 章让同一物件再出现一次，第二次必须改变它的含义"
+    },
+    {
+      "name": "对话留白",
+      "desc": "该回答的地方用动作/关门代替",
+      "examples": [
+        {
+          "chapter": "CH0004",
+          "quote": "老周没说话，把门关上了。"
+        }
+      ],
+      "imitable_action": "关键追问后，让人物做一个小动作再结束场景，不解释"
+    },
+    {
+      "name": "章末抛新问题",
+      "desc": "每章最后一段引入新信息或新威胁",
+      "examples": [
+        {
+          "chapter": "CH0002",
+          "quote": "残留着半个红漆指印。"
+        },
+        {
+          "chapter": "CH0003",
+          "quote": "他回来了。那本书也回来了。"
+        }
+      ],
+      "imitable_action": "章末最后 3 行只做一件事：让读者产生一个必须翻页的问题"
+    },
+    {
+      "name": "信息延迟",
+      "desc": "先给物证，后给解释，解释放在人物被迫开口时",
+      "examples": [
+        {
+          "chapter": "CH0003",
+          "quote": "此卷出于城南码头，秦氏经手"
+        }
+      ],
+      "imitable_action": "物证先出现，隔 1–2 章再由人物对话解释，解释必须带代价"
+    }
+  ],
+  "emotion_curve": [
+    {
+      "range": "CH0001-CH0002",
+      "peak_chapter": "CH0002",
+      "type": "威胁升级"
+    },
+    {
+      "range": "CH0003-CH0004",
+      "peak_chapter": "CH0004",
+      "type": "真相逼近"
+    },
+    {
+      "range": "CH0005-CH0006",
+      "peak_chapter": "CH0006",
+      "type": "对决释放"
+    }
+  ]
+}

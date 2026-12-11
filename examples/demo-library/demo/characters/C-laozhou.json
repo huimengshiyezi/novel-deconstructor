@@ -1,0 +1,72 @@
+{
+  "id": "C-laozhou",
+  "name": "老周",
+  "aliases": [
+    "周师父",
+    "周老板"
+  ],
+  "role": "导师/隐瞒者",
+  "first_chapter": "CH0001",
+  "last_chapter": "CH0006",
+  "identity": "拾遗斋店主，沈砚父亲的旧友",
+  "personality": [
+    "怯懦（CH0005 承认收钱不敢报警）",
+    "愧疚（CH0004 交出钥匙）",
+    "护短（CH0002 谎称沈砚是远房亲戚）"
+  ],
+  "desire": "保住书店，把沈砚平安养大",
+  "fear": "当年收钱的事曝光，沈砚恨他",
+  "core_conflict": "自保 vs 愧疚",
+  "key_choices": [
+    {
+      "chapter": "CH0002",
+      "choice": "向秦九隐瞒沈砚身份",
+      "cost": "继续撒谎",
+      "quote": "远房亲戚，来帮忙的。"
+    },
+    {
+      "chapter": "CH0005",
+      "choice": "承认收钱并交底",
+      "cost": "失去沈砚的信任",
+      "quote": "我收了。"
+    }
+  ],
+  "arc": [
+    {
+      "stage": "回避",
+      "chapter": "CH0001",
+      "state": "用“欠债走了”搪塞"
+    },
+    {
+      "stage": "被逼",
+      "chapter": "CH0004",
+      "state": "交出钥匙，承认父亲去了码头"
+    },
+    {
+      "stage": "坦白",
+      "chapter": "CH0005",
+      "state": "承认收信封、没有报警"
+    },
+    {
+      "stage": "离开",
+      "chapter": "CH0006",
+      "state": "交出店契后离开"
+    }
+  ],
+  "speech_style": "句子短，常以“别”开头",
+  "evidence": [
+    {
+      "chapter": "CH0002",
+      "quote": "别碰穿蓝布衫的人。"
+    },
+    {
+      "chapter": "CH0005",
+      "quote": "我收了。"
+    },
+    {
+      "chapter": "CH0006",
+      "quote": "这店，以后是你的。"
+    }
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,140 @@
+{
+  "edges": [
+    {
+      "id": "R-001",
+      "from": "C-shenyan",
+      "to": "C-laozhou",
+      "type": "师徒",
+      "direction": "双向",
+      "start_chapter": "CH0001",
+      "end_chapter": "CH0006",
+      "changes": [
+        {
+          "chapter": "CH0004",
+          "event": "从信任到逼问：沈砚当面质问，老周回避",
+          "quote": "有些事，知道了对你没好处。"
+        },
+        {
+          "chapter": "CH0005",
+          "event": "从怀疑到坦白：老周承认收钱",
+          "quote": "我收了。"
+        }
+      ],
+      "evidence": [
+        {
+          "chapter": "CH0001",
+          "quote": "师父老周坐在柜台后面"
+        },
+        {
+          "chapter": "CH0006",
+          "quote": "这店，以后是你的。"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "R-002",
+      "from": "C-shenyan",
+      "to": "C-qinjiu",
+      "type": "敌对",
+      "direction": "双向",
+      "start_chapter": "CH0002",
+      "end_chapter": "CH0006",
+      "changes": [
+        {
+          "chapter": "CH0006",
+          "event": "从暗斗到正面冲突：仓库堵人",
+          "quote": "你跟你爹一样，爱管闲事。"
+        }
+      ],
+      "evidence": [
+        {
+          "chapter": "CH0002",
+          "quote": "那目光在他脸上停了两秒，像在认人。"
+        },
+        {
+          "chapter": "CH0006",
+          "quote": "秦九，跟我们走一趟。"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "R-003",
+      "from": "C-shenyan",
+      "to": "C-aying",
+      "type": "朋友",
+      "direction": "双向",
+      "start_chapter": "CH0001",
+      "end_chapter": "CH0006",
+      "changes": [
+        {
+          "chapter": "CH0006",
+          "event": "从日常照应到并肩行动",
+          "quote": "我跟你去。"
+        }
+      ],
+      "evidence": [
+        {
+          "chapter": "CH0001",
+          "quote": "给你留的姜茶。"
+        },
+        {
+          "chapter": "CH0006",
+          "quote": "我表哥在市场管理所。"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "R-004",
+      "from": "C-laozhou",
+      "to": "C-qinjiu",
+      "type": "交易",
+      "direction": "双向",
+      "start_chapter": "CH0002",
+      "end_chapter": "CH0005",
+      "changes": [
+        {
+          "chapter": "CH0005",
+          "event": "旧交易曝光：秦九给信封封口",
+          "quote": "他们给了我一个信封，让我别报警。"
+        }
+      ],
+      "evidence": [
+        {
+          "chapter": "CH0002",
+          "quote": "秦老板，小本生意，没什么老货。"
+        },
+        {
+          "chapter": "CH0005",
+          "quote": "他们给了我一个信封，让我别报警。"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "R-005",
+      "from": "C-laozhou",
+      "to": "C-shenwangshu",
+      "type": "旧怨",
+      "direction": "单向",
+      "start_chapter": "CH0005",
+      "end_chapter": "CH0005",
+      "changes": [
+        {
+          "chapter": "CH0005",
+          "event": "愧疚暴露：受托照看沈砚却没做到",
+          "quote": "你爹托我照顾你，我连这个都没做到。"
+        }
+      ],
+      "evidence": [
+        {
+          "chapter": "CH0005",
+          "quote": "你爹回来过一次，浑身是水。"
+        }
+      ],
+      "confidence": "high"
+    }
+  ]
+}

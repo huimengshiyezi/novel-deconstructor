@@ -1,0 +1,53 @@
+{
+  "id": "C-aying",
+  "name": "阿萤",
+  "aliases": [],
+  "role": "盟友/情感线",
+  "first_chapter": "CH0001",
+  "last_chapter": "CH0006",
+  "identity": "拾遗斋隔壁茶铺的女儿",
+  "personality": [
+    "热心（CH0001 送姜茶）",
+    "果断（CH0006 解围裙跟去）"
+  ],
+  "desire": "帮沈砚查清真相",
+  "fear": "沈砚出事",
+  "core_conflict": "帮忙 vs 自身安全",
+  "key_choices": [
+    {
+      "chapter": "CH0006",
+      "choice": "去市场管理所叫表哥",
+      "cost": "卷入冲突",
+      "quote": "我表哥在市场管理所。"
+    }
+  ],
+  "arc": [
+    {
+      "stage": "旁观",
+      "chapter": "CH0001",
+      "state": "送茶、提醒陌生人"
+    },
+    {
+      "stage": "参与",
+      "chapter": "CH0006",
+      "state": "分头叫人"
+    },
+    {
+      "stage": "并肩",
+      "chapter": "CH0006",
+      "state": "带管理员赶到"
+    }
+  ],
+  "speech_style": "直接、口语",
+  "evidence": [
+    {
+      "chapter": "CH0001",
+      "quote": "给你留的姜茶。"
+    },
+    {
+      "chapter": "CH0006",
+      "quote": "我跟你去。"
+    }
+  ],
+  "confidence": "high"
+}

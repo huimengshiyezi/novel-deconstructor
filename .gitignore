@@ -1,0 +1,8 @@
+# 书库不在这里：拆解产物（含原书章节）在 skill 外的 _拆解库/，不随 skill 分发
+/books/
+
+# Python 缓存与临时产物
+__pycache__/
+*.py[cod]
+*.tmp
+nul

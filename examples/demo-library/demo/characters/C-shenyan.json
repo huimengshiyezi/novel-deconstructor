@@ -1,0 +1,71 @@
+{
+  "id": "C-shenyan",
+  "name": "沈砚",
+  "aliases": [
+    "沈砚"
+  ],
+  "role": "主角",
+  "first_chapter": "CH0001",
+  "last_chapter": "CH0006",
+  "identity": "城南旧书街拾遗斋的学徒，父亲沈望舒六年前在码头失踪",
+  "personality": [
+    "执拗（CH0004 当面逼问老周）",
+    "细心（CH0003 发现页脚批注与水渍）",
+    "重情（CH0006 接店后挂父亲照片）"
+  ],
+  "desire": "查清父亲失踪的真相，找回父亲的下落",
+  "fear": "自己也会像父亲一样被这条街吞掉，无人追问",
+  "core_conflict": "求真相 vs 怕失去师父与安稳生活",
+  "key_choices": [
+    {
+      "chapter": "CH0004",
+      "choice": "当面质问老周",
+      "cost": "师徒裂痕",
+      "quote": "我爹不是欠债走的。"
+    },
+    {
+      "chapter": "CH0006",
+      "choice": "独自去仓库取证",
+      "cost": "生命危险",
+      "quote": "沈砚推门进去。"
+    }
+  ],
+  "arc": [
+    {
+      "stage": "隐忍",
+      "chapter": "CH0001",
+      "state": "只想安稳当学徒，对父亲的疑问压着不问"
+    },
+    {
+      "stage": "起疑",
+      "chapter": "CH0003",
+      "state": "发现父亲批注，开始私下查"
+    },
+    {
+      "stage": "逼问",
+      "chapter": "CH0004",
+      "state": "与老周摊牌，拿到钥匙"
+    },
+    {
+      "stage": "承担",
+      "chapter": "CH0006",
+      "state": "独自去仓库取证，接手书店"
+    }
+  ],
+  "speech_style": "短句，少用感叹",
+  "evidence": [
+    {
+      "chapter": "CH0001",
+      "quote": "沈砚把钥匙攥进手心。"
+    },
+    {
+      "chapter": "CH0004",
+      "quote": "我爹不是欠债走的。"
+    },
+    {
+      "chapter": "CH0006",
+      "quote": "按规矩收。"
+    }
+  ],
+  "confidence": "high"
+}

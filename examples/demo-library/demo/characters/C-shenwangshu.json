@@ -1,0 +1,54 @@
+{
+  "id": "C-shenwangshu",
+  "name": "沈望舒",
+  "aliases": [
+    "沈砚的父亲"
+  ],
+  "role": "缺席者",
+  "first_chapter": "CH0005",
+  "last_chapter": "CH0006",
+  "identity": "沈砚的父亲，六年前在码头失踪的古籍从业者",
+  "personality": [
+    "较真（CH0005 写信举报秦九）"
+  ],
+  "desire": "举报秦九盗卖古籍",
+  "fear": "家人被牵连",
+  "core_conflict": "正义 vs 自保",
+  "key_choices": [
+    {
+      "chapter": "CH0005",
+      "choice": "把证据藏进铁盒并写信举报",
+      "cost": "失踪",
+      "quote": "若我出事，请查三号仓库。"
+    }
+  ],
+  "arc": [
+    {
+      "stage": "发现",
+      "chapter": "CH0005",
+      "state": "查到秦九盗卖"
+    },
+    {
+      "stage": "藏证",
+      "chapter": "CH0005",
+      "state": "把租契与信放进铁盒"
+    },
+    {
+      "stage": "失踪",
+      "chapter": "CH0005",
+      "state": "去码头后再未出现"
+    }
+  ],
+  "speech_style": "",
+  "evidence": [
+    {
+      "chapter": "CH0005",
+      "quote": "信是写给市场管理所的。"
+    },
+    {
+      "chapter": "CH0005",
+      "quote": "租契上的日期，是父亲失踪前三天。"
+    }
+  ],
+  "confidence": "high"
+}

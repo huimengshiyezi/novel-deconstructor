@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "F-001",
+      "name": "半枚铜钥匙",
+      "dimension": "道具细节",
+      "plant_chapter": "CH0001",
+      "plant_quote": "半枚铜钥匙，断口很旧。",
+      "payoff_chapter": "CH0005",
+      "payoff_quote": "铁盒在父亲旧屋的床底下。",
+      "status": "paid",
+      "notes": "另一半点在 CH0004 由老周交出",
+      "confidence": "high"
+    },
+    {
+      "id": "F-002",
+      "name": "别碰穿蓝布衫的人",
+      "dimension": "人物动机",
+      "plant_chapter": "CH0002",
+      "plant_quote": "别碰穿蓝布衫的人。",
+      "payoff_chapter": "CH0006",
+      "payoff_quote": "秦九站在最里面，还是那件蓝布衫。",
+      "status": "paid",
+      "notes": "蓝布衫=秦九的身份标记",
+      "confidence": "high"
+    },
+    {
+      "id": "F-003",
+      "name": "书页水渍",
+      "dimension": "真相揭晓",
+      "plant_chapter": "CH0003",
+      "plant_quote": "形状像一只摊开的手",
+      "payoff_chapter": "CH0006",
+      "payoff_quote": "和那本残卷上的，一模一样。",
+      "status": "paid",
+      "notes": "证明残卷来自码头仓库",
+      "confidence": "high"
+    }
+  ]
+}

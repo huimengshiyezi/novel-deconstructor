@@ -1,0 +1,19 @@
+{
+  "slug": "demo",
+  "title": "拾遗斋（合成示例）",
+  "author": "测试样本",
+  "genre": "悬疑",
+  "platform": "短篇",
+  "source_file": "demo-source.txt",
+  "source_sha256": "b0f2759d2806a29682635ec05b25d35f9c790a9a1296a26501bce3805b89b8a1",
+  "encoding": "utf-8-sig",
+  "split_method": "chapter-regex",
+  "total_chapters": 6,
+  "total_chars": 3204,
+  "mode": "standard",
+  "scope": "示例全书（6 章）",
+  "status": "done",
+  "created_at": "2026-12-11T17:55:31",
+  "updated_at": "2026-12-11T17:55:31",
+  "note": "合成测试文本，非真实作品；用于演示拆解产物格式"
+}
